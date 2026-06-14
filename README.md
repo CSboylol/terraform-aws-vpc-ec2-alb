@@ -21,3 +21,14 @@ This project provisions AWS infrastructure using Terraform, including:
 cd deploy
 terraform init
 terraform apply
+
+## Final Project Note
+
+For the final DevOps project, the main Terraform work is located under:
+
+final-exam-builder/
+
+This folder contains the Terraform configuration for creating a builder EC2 instance with SSH access, security group rules for ports 22 and 5001, and Docker/Docker Compose installation through user_data.
+
+The configuration was prepared and validated locally. A full terraform apply was not required for the final local demo.
+
